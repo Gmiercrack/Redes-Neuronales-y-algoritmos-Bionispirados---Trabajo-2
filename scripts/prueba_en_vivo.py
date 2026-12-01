@@ -18,7 +18,7 @@ from pathlib import Path
 # =============================================================================
 # PARÁMETROS PARA CAMBIAR EN VIVO
 # =============================================================================
-PARTE = "lgd"                  # "pd" (Parte 1) | "lgd" (Parte 2)
+PARTE = "pd"                  # "pd" (Parte 1) | "lgd" (Parte 2)
 USAR_DEMO = True              # True: rápido (< 30 s) | False: 100 % de los datos
 FRACCION_DEMO = 0.2           # Fracción de entrenamiento cuando USAR_DEMO = True
 
